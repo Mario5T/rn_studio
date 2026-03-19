@@ -1,0 +1,58 @@
+{
+  "name": "sim-bridge",
+  "version": "0.3.0",
+  "description": "Zero-config native orchestrator for React Native Playground",
+  "main": "dist/index.js",
+  "bin": {
+    "sim-bridge": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "react-native",
+    "expo",
+    "simulator",
+    "ios",
+    "playground",
+    "dev-tools"
+  ],
+  "author": "Aditya Singh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Gravattack/rn_prototype1.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "os": [
+    "darwin"
+  ],
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^14.0.2",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "fs-extra": "^11.1.1",
+    "uuid": "^9.0.0",
+    "ws": "^8.13.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^4.17.25",
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^20.19.37",
+    "@types/uuid": "^9.0.8",
+    "@types/ws": "^8.18.1",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.4"
+  }
+}
